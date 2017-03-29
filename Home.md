@@ -7,6 +7,7 @@
 
 ## vim
 * [Vim anti-patterns](https://sanctum.geek.nz/arabesque/vim-anti-patterns/)
+* [A Good Vimrc](https://dougblack.io/words/a-good-vimrc.html)
 
 ## tmux
 * [An introduction to tmux](http://perltricks.com/article/an-introduction-to-tmux/)
