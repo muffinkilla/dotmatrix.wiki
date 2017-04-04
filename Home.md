@@ -8,6 +8,7 @@
 ## vim
 * [Vim anti-patterns](https://sanctum.geek.nz/arabesque/vim-anti-patterns/)
 * [A good vimrc](https://dougblack.io/words/a-good-vimrc.html)
+* [Vim as an IDE](https://blog.jez.io/2015/03/03/vim-as-an-ide/)
 
 ## tmux
 * [An introduction to tmux](http://perltricks.com/article/an-introduction-to-tmux/)
