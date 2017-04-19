@@ -13,3 +13,4 @@
 ## tmux
 * [An introduction to tmux](http://perltricks.com/article/an-introduction-to-tmux/)
 * [Using tmux properly](http://danielallendeutsch.com/blog/16-using-tmux-properly.html)
+* [Tmux and Vim - even better together](https://blog.bugsnag.com/tmux-and-vim/)
