@@ -5,6 +5,7 @@
 * [Defensive Bash programming](http://www.kfirlavi.com/blog/2012/11/14/defensive-bash-programming)
 * [Good practices for writing shell scripts](http://www.yoone.eu/articles/2-good-practices-for-writing-shell-scripts.html)
 * [Anybody can write good bash (with a little effort)](https://blog.yossarian.net/2020/01/23/Anybody-can-write-good-bash-with-a-little-effort)
+* [Update your Bash prompt with the command start time](https://redandblack.io/blog/2020/bash-prompt-with-updating-time)
 
 ## vim
 * [Vim anti-patterns](https://sanctum.geek.nz/arabesque/vim-anti-patterns/)
